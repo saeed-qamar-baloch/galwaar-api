@@ -1,0 +1,24 @@
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+
+# Local settings and secrets
+appsettings.Development.json
+secrets.json
+
+# SQL Server database files
+*.mdf
+*.ldf
+*.bak
+
+# Logs
+*.log
+
+# User-specific files
+*.userosscache

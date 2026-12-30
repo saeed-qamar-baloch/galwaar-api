@@ -1,0 +1,6 @@
+@RekhtaBalochi_HostAddress = http://localhost:5154
+
+GET {{RekhtaBalochi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
